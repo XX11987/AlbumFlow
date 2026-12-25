@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">卷阅</string>
+
+    <string name="root_title">卷阅</string>
+    <string name="root_subtitle">选择一个相册根目录</string>
+    <string name="root_hint">只有手动指定目录后才会开始扫描。\n目录结构应为：根目录 / 相册 / 章节 / 图片。</string>
+    <string name="root_pick">选择根目录</string>
+    <string name="root_current">当前根目录</string>
+    <string name="root_change">重新选择</string>
+    <string name="root_clear">清除根目录</string>
+
+    <string name="albums_title">相册</string>
+    <string name="albums_empty">还没有扫描到相册。\n点右上角设置里的「重新扫描」，或重新选择根目录。</string>
+    <string name="album_meta">%1$d 章 · %2$d 张</string>
+
+    <string name="action_sort">排序</string>
+    <string name="sort_name_asc">名称 ↑</string>
+    <string name="sort_name_desc">名称 ↓</string>
+    <string name="sort_time_desc">时间 新→旧</string>
+    <string name="sort_time_asc">时间 旧→新</string>
+
+    <string name="action_layout">切换布局</string>
+    <string name="layout_large">大格（两列）</string>
+    <string name="layout_small">小格（三列）</string>
+    <string name="layout_list">列表</string>
+    <string name="action_scan_incremental">增量扫描</string>
+    <string name="action_scan_incremental_desc">仅扫描新增相册，跳过已入库目录</string>
+    <string name="action_rescan">全量重新扫描</string>
+    <string name="action_rescan_desc">完整核对所有相册、章节与图片变更</string>
+
+    <string name="chapters_title">章节</string>
+    <string name="chapter_count">%1$d 张</string>
+    <string name="chapter_read">阅读</string>
+    <string name="chapter_start_reading">开始阅读</string>
+    <string name="chapter_continue_reading">继续阅读</string>
+    <string name="chapter_favorited">已收藏</string>
+    <string name="chapter_progress_new">未开始</string>
+    <string name="chapter_progress_read">读到第 %1$d 张</string>
+    <string name="chapter_progress_finished">已读完</string>
+    <string name="settings_theme_section">外观主题</string>
+    <string name="settings_tools_section">管理与工具</string>
+
+    <string name="preview_title">预览</string>
+    <string name="preview_continue">继续阅读</string>
+    <string name="preview_empty">这一章没有图片</string>
+
+    <string name="reader_back">返回</string>
+    <string name="measuring_dimensions">读取图片尺寸 %1$d/%2$d</string>
+    <string name="measuring_dimensions_unknown">读取图片尺寸…</string>
+    <string name="reader_orientation_follow">跟随系统</string>
+    <string name="reader_orientation_portrait">竖屏</string>
+    <string name="reader_orientation_landscape">横屏</string>
+    <string name="reader_mode_strip">长条</string>
+    <string name="reader_mode_single">单张</string>
+
+    <string name="reader_next_chapter">下一章：%1$s</string>
+    <string name="reader_next_chapter_open">看下一章</string>
+    <string name="reader_last_chapter">这一章到最后一页了</string>
+    <string name="reader_prev_chapter">上一章</string>
+    <string name="reader_next_chapter_short">下一章</string>
+    <string name="reader_settings_title">阅读设置</string>
+    <string name="reader_settings_mode">阅读版式</string>
+    <string name="reader_settings_orientation">屏幕方向</string>
+    <string name="reader_settings_page_badge">阅读时显示页码角标</string>
+    <string name="reader_settings_bg">背景色调</string>
+    <string name="reader_bg_black">纯黑</string>
+    <string name="reader_bg_dark_gray">深灰</string>
+
+    <string name="tab_albums">相册</string>
+    <string name="tab_favorites">收藏</string>
+
+    <string name="favorites_title">收藏</string>
+    <string name="favorites_empty">还没有收藏的相册。\n在相册页点封面右上角的星标即可收藏。</string>
+    <string name="favorites_all">全部</string>
+    <string name="favorites_uncategorized">未分组</string>
+    <string name="favorites_empty_filter">这里还没有相册</string>
+    <string name="favorite_add">收藏</string>
+    <string name="favorite_remove">取消收藏</string>
+    <string name="favorite_category_title">收藏到</string>
+
+    <string name="category_new">新建分类</string>
+    <string name="category_rename">重命名</string>
+    <string name="category_delete">删除分类</string>
+    <string name="category_empty">还没有分类，可以先用右上角「新建分类」建一个。</string>
+    <string name="category_new_title">新建分类</string>
+    <string name="category_rename_title">重命名分类</string>
+    <string name="category_name_label">分类名称</string>
+    <string name="category_delete_message">「%1$s」里的相册会一并取消收藏，这个操作不能撤销。</string>
+
+    <string name="action_cancel">取消</string>
+    <string name="action_search">搜索</string>
+    <string name="search_hint">搜索相册名或标签</string>
+    <string name="search_clear">清空搜索</string>
+    <string name="search_empty">没有匹配的相册</string>
+    <string name="tag_edit_title">管理相册标签</string>
+    <string name="tag_add_hint">输入新标签名</string>
+    <string name="tag_add_action">添加</string>
+    <string name="tag_add_chip">标签</string>
+    <string name="tag_empty_hint">还没有标签，在上方输入名称即可创建。</string>
+    <string name="tag_manage_title">管理全部标签</string>
+    <string name="tag_manage_action">管理标签</string>
+    <string name="tag_rename_title">重命名标签</string>
+    <string name="tag_delete_title">删除标签</string>
+    <string name="tag_delete_message">删除标签「%1$s」？所有相册上的该标签关联会一并移除。</string>
+    <string name="tag_match_and">AND · 全部满足</string>
+    <string name="tag_match_or">OR · 任一满足</string>
+    <string name="tag_filter_clear">清空</string>
+    <string name="action_ok">确定</string>
+    <string name="action_delete">删除</string>
+
+    <string name="preview_selected">已选 %1$d 张</string>
+    <string name="preview_select_all">全选</string>
+    <string name="preview_delete">删除</string>
+
+    <string name="delete_confirm_title">移入回收站</string>
+    <string name="delete_confirm_message">将把 %1$d 张图片移入回收站，30 天后自动清理，期间可以恢复。</string>
+    <string name="delete_running_title">正在移入回收站</string>
+    <string name="delete_running">%1$d / %2$d</string>
+    <string name="delete_no_permission_title">缺少写入权限</string>
+    <string name="delete_no_permission">当前目录只有读取权限，无法删除。请回到相册页，点顶部提示里的「补授权」，选同一个目录授权一次即可。已扫描的相册和阅读进度不会丢。</string>
+    <string name="delete_scan_running_title">正在扫描</string>
+    <string name="delete_scan_running">扫描期间不能删除，等扫描结束后再试。</string>
+
+    <string name="write_permission_missing">当前目录只有读取权限，删除和恢复会失败。点下面的按钮补一次写入授权，选同一个目录即可。</string>
+    <string name="write_permission_fix">补授权</string>
+
+    <string name="trash_title">回收站</string>
+    <string name="trash_empty">回收站是空的</string>
+    <string name="trash_hint">保留 30 天，到期自动清理。当前占用 %1$s</string>
+    <string name="trash_empty_action">清空回收站</string>
+    <string name="trash_empty_message">清空回收站？其中的 %1$d 张图片将被永久删除，无法恢复。</string>
+    <string name="trash_delete_forever">永久删除</string>
+    <string name="trash_delete_message">「%1$s」将被永久删除，无法恢复。</string>
+    <string name="trash_restore">恢复</string>
+    <string name="trash_restore_ok">已恢复，正在重新扫描</string>
+    <string name="trash_restore_failed">恢复失败：原目录可能已被删除或改名</string>
+    <string name="trash_emptied">回收站已清空</string>
+    <string name="trash_item_meta">%1$s · %2$s</string>
+
+    <string name="action_refresh">刷新</string>
+    <string name="action_settings">设置</string>
+    <string name="action_dismiss">知道了</string>
+
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+
+    <string name="scan_running">正在扫描…</string>
+    <string name="scan_done">扫描完成</string>
+    <string name="scan_failed">扫描失败：%1$s</string>
+    <string name="scan_retry">重试</string>
+    <string name="scan_progress_albums">相册 %1$d/%2$d</string>
+    <string name="scan_progress_collected">已收集 %1$d 张</string>
+
+    <string name="scan_issue_root_loose">根目录有 %1$d 张图片没归入相册</string>
+    <string name="scan_issue_album_loose">%1$d 个相册里共有 %2$d 张图片不在任何章节中</string>
+    <string name="scan_issue_album_loose_one">「%1$s」有 %2$d 张图片不在任何章节中</string>
+    <string name="scan_issue_no_albums">根目录下没有子文件夹</string>
+    <string name="scan_issue_all">查看全部</string>
+    <string name="scan_issue_title">扫描发现的问题</string>
+    <string name="action_close">关闭</string>
+    <string name="action_export_diagnostics">导出诊断文件</string>
+    <string name="diagnostics_empty">还没有诊断文件（没崩过，也没扫描过）</string>
+    <string name="diagnostics_share_title">分享诊断文件</string>
+
+    <string name="delete_album">删除相册</string>
+    <string name="delete_album_title">删除相册「%1$s」</string>
+    <string name="delete_album_meta">%1$d 章 · %2$d 张 · %3$s</string>
+    <string name="delete_album_warning">图片会移进回收站，30 天内可以恢复；这个相册的阅读进度会一起消失。</string>
+    <string name="delete_album_to_trash">移到回收站</string>
+    <string name="delete_album_direct">直接删除</string>
+    <string name="delete_album_direct_warning">直接删除不进回收站，删掉就找不回来了。确定？</string>
+    <string name="delete_album_running">正在删除 %1$d/%2$d</string>
+    <string name="delete_album_done">已删除 %1$d 张，未处理 %2$d 张</string>
+    <string name="delete_album_stopped">已停止，处理了 %1$d 张</string>
+    <string name="delete_album_failed">没能删掉任何图片，可能是这个目录不支持删除。</string>
+    <string name="delete_album_no_permission">当前目录只有读取权限，无法删除图片。补授权之后才能删，不用重新扫描。</string>
+    <string name="delete_album_scan_busy">正在扫描目录，等扫描结束后再删。</string>
+
+    <string name="loading">加载中…</string>
+
+    <!-- 多根目录 -->
+    <string name="roots_all">全部相册</string>
+    <string name="roots_switch">切换根目录</string>
+    <string name="roots_manage">管理根目录</string>
+    <string name="roots_title">根目录</string>
+    <string name="roots_add">添加目录</string>
+    <string name="roots_hint">每个目录下第一层文件夹就是一个相册。可以添加多个目录，互不包含；移除目录不会删除相册、进度和收藏。</string>
+    <string name="roots_empty">还没有添加目录</string>
+    <string name="roots_empty_hint">还没有添加任何目录。点右上角「管理根目录」添加一个目录开始。</string>
+    <string name="roots_remove">移除</string>
+    <string name="roots_remove_title">移除「%1$s」？</string>
+    <string name="roots_remove_message">只会把它从列表里去掉，相册、阅读进度、收藏都保留；以后把同一个目录加回来，它们还在。</string>
+    <string name="roots_overlap">这个目录和已添加的目录有包含关系，换一个吧。</string>
+    <string name="roots_added">已添加，正在扫描</string>
+    <string name="roots_scanning">扫描中…</string>
+    <string name="roots_already">这个目录已经添加过了</string>
+    <string name="scan_issue_root_unavailable">「%1$s」现在读不到，原有数据都保留了</string>
+
+    <!-- 0.9.0 纸本·墨色·朱印 重设计新增文案 -->
+    <string name="root_slogan">把文件夹，读成一本书。</string>
+    <string name="root_privacy_hint">只读取你选中的目录，不扫描全盘。</string>
+    <string name="root_structure_root">根目录</string>
+    <string name="root_structure_album">相册</string>
+    <string name="root_structure_chapter">章节</string>
+    <string name="root_structure_image">图片</string>
+    <string name="albums_count">%1$d 本</string>
+    <string name="favorites_count">%1$d 本</string>
+    <string name="layout_two_columns">两列</string>
+    <string name="layout_three_columns">三列</string>
+    <string name="chapter_continue_reading_detail">继续阅读 · %1$s 第 %2$d 张</string>
+    <string name="chapters_read_summary">已读 %1$d / %2$d</string>
+    <string name="album_actions_title">相册操作</string>
+    <string name="album_action_edit_tags">编辑标签</string>
+    <string name="album_action_favorite">收藏到分类…</string>
+    <string name="album_action_unfavorite">取消收藏</string>
+    <string name="preview_last_read">上次读到这里</string>
+    <string name="reader_chapter_end">本章完</string>
+    <string name="reader_all_finished">全部读完了</string>
+    <string name="trash_expires_in">%1$d 天后自动清除</string>
+    <string name="trash_deleted_ago">%1$s删除</string>
+    <string name="settings_scan_section">扫描</string>
+    <string name="settings_manage_section">管理</string>
+    <string name="action_more">更多</string>
+    <string name="search_close">关闭搜索</string>
+    <string name="album_meta_chapters_only">%1$d 章</string>
+    <string name="magnitude_chapters">章</string>
+    <string name="magnitude_photos">张</string>
+    <string name="magnitude_size">大小</string>
+    <string name="settings_theme_short">外观</string>
+    <string name="trash_clear_short">清空</string>
+    <string name="trash_subtitle">占用 %1$s · 保留 30 天</string>
+    <string name="roots_add_short">添加</string>
+    <string name="roots_album_count">%1$d 本相册</string>
+    <string name="scan_running_root">扫描「%1$s」· 相册 %2$d/%3$d</string>
+    <string name="scan_running_all">正在扫描 · 相册 %1$d/%2$d</string>
+</resources>

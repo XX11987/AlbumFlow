@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Rolled hand scroll slightly unrolled -->
+    <path
+        android:pathData="M36,64 Q44,64 44,82 Q44,100 36,100 Q28,100 28,82 Q28,64 36,64 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#2B2622" />
+    <path
+        android:pathData="M36,64 L116,64 Q126,64 126,82 Q126,100 116,100 L36,100"
+        android:strokeWidth="3.2"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Loose curling tying string -->
+    <path
+        android:pathData="M78,64 Q86,44 104,48 Q116,52 110,38"
+        android:strokeWidth="2.8"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Tilted vermilion square seal -->
+    <path
+        android:fillColor="#C2502F"
+        android:pathData="M96,108 L108,104 L112,116 L100,120 Z" />
+</vector>

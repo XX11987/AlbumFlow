@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Closed hardcover book lying flat, slight 3/4 view -->
+    <path
+        android:pathData="M34,64 L106,50 L128,84 L56,98 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#2B2622"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M34,64 L34,76 L56,110 L128,96 L128,84"
+        android:strokeWidth="2.6"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M56,98 L56,110"
+        android:strokeWidth="2.2"
+        android:strokeColor="#2B2622" />
+    <!-- Vermilion silk ribbon bookmark trailing softly downward -->
+    <path
+        android:pathData="M94,96 Q98,114 90,126 L96,123 L100,130 Q106,115 101,94 Z"
+        android:fillColor="#C2502F" />
+</vector>

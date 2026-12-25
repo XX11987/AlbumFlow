@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  只暴露应用私有 files 目录的根：崩溃日志 crash-*.txt 和扫描轨迹 scan-trace.txt 都在这里。
+  不暴露整个存储，也不暴露 cache。
+-->
+<paths>
+    <files-path
+        name="diagnostics"
+        path="." />
+</paths>

@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Closed book (always dark mode for reader) -->
+    <path
+        android:pathData="M26,96 L94,96 L94,116 L26,116 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#E6DED2"
+        android:strokeLineJoin="round" />
+    <!-- Calligraphy brush laid neatly on top -->
+    <path
+        android:pathData="M34,88 L88,88"
+        android:strokeWidth="2.8"
+        android:strokeColor="#E6DED2"
+        android:strokeLineCap="round" />
+    <!-- Small steaming teacup beside it -->
+    <path
+        android:pathData="M106,96 L132,96 L128,112 Q126,116 119,116 Q112,116 110,112 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#E6DED2"
+        android:strokeLineJoin="round" />
+    <!-- Soft tea steam curl -->
+    <path
+        android:pathData="M118,86 Q114,78 120,72 Q124,66 118,60"
+        android:strokeWidth="2.2"
+        android:strokeColor="#E6DED2"
+        android:strokeLineCap="round" />
+    <!-- Small vermilion seal on book cover -->
+    <path
+        android:fillColor="#E07A5F"
+        android:pathData="M78,102 L86,102 L86,110 L78,110 Z" />
+</vector>

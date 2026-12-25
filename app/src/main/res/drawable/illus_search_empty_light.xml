@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Blank sheet of paper -->
+    <path
+        android:pathData="M40,34 L120,34 L120,128 L40,128 Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#2B2622"
+        android:strokeLineJoin="round" />
+    <!-- Magnifying glass resting diagonally -->
+    <path
+        android:pathData="M74,50 A22,22 0 1,0 74.1,50 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#2B2622" />
+    <path
+        android:pathData="M90,88 L110,108"
+        android:strokeWidth="4"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Three tiny ink dots inside lens -->
+    <path
+        android:fillColor="#2B2622"
+        android:pathData="M65,72 A2,2 0 1,0 65.1,72 Z M74,72 A2,2 0 1,0 74.1,72 Z M83,72 A2,2 0 1,0 83.1,72 Z" />
+    <!-- Vermilion seal at bottom-right of paper -->
+    <path
+        android:fillColor="#C2502F"
+        android:pathData="M104,114 L112,114 L112,122 L104,122 Z" />
+</vector>

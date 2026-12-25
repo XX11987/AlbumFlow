@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Open blank book -->
+    <path
+        android:pathData="M28,50 Q54,44 80,54 Q106,44 132,50 L132,112 Q106,106 80,116 Q54,106 28,112 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#2B2622"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M80,54 L80,116"
+        android:strokeWidth="2.2"
+        android:strokeColor="#2B2622" />
+    <!-- Thin ink brush resting across bottom edge -->
+    <path
+        android:pathData="M42,126 L112,122"
+        android:strokeWidth="3"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#2B2622"
+        android:pathData="M112,120 Q122,120 124,122 Q122,124 112,124 Z" />
+    <!-- Small vermilion seal on lower corner of right page -->
+    <path
+        android:fillColor="#C2502F"
+        android:pathData="M114,96 L122,96 L122,104 L114,104 Z" />
+</vector>

@@ -1,0 +1,79 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+    <!-- Left: plain paper folder -->
+    <path
+        android:pathData="M48,154 L48,104 Q48,98 54,98 L76,98 L84,106 L108,106 Q114,106 114,112 L114,154 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M56,118 L106,118"
+        android:strokeWidth="2"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Drifting loose pages -->
+    <path
+        android:pathData="M118,92 Q128,84 138,88 L142,102 Q132,98 122,106 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M126,122 Q134,118 142,120"
+        android:strokeWidth="2"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Center: stack of hand-bound thread-sewn books -->
+    <path
+        android:pathData="M148,144 L204,144 L204,156 L148,156 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#2B2622"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M152,130 L208,130 L208,142 L152,142 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#2B2622"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M150,116 L202,116 L202,128 L150,128 Z"
+        android:strokeWidth="2.6"
+        android:strokeColor="#2B2622"
+        android:strokeLineJoin="round" />
+    <!-- Thread stitches on spine -->
+    <path
+        android:pathData="M160,116 L160,128 M162,130 L162,142 M158,144 L158,156"
+        android:strokeWidth="2"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Right: half-unrolled horizontal hand scroll -->
+    <path
+        android:pathData="M222,106 L264,106 Q272,106 272,114 L272,148 Q272,156 264,156 L222,156"
+        android:strokeWidth="2.8"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M222,102 L222,160"
+        android:strokeWidth="5"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M266,106 Q260,131 266,156"
+        android:strokeWidth="2.2"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Subtle brush lines on scroll -->
+    <path
+        android:pathData="M236,120 L254,120 M236,130 L250,130"
+        android:strokeWidth="2"
+        android:strokeColor="#2B2622"
+        android:strokeLineCap="round" />
+    <!-- Vermilion seal stamp on scroll corner -->
+    <path
+        android:fillColor="#C2502F"
+        android:pathData="M242,140 L252,140 L252,150 L242,150 Z" />
+</vector>

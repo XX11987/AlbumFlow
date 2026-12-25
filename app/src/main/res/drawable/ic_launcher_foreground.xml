@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left scroll roller -->
+    <path
+        android:fillColor="#2A2520"
+        android:pathData="M31,27 L35,27 Q36,27 36,28 L36,78 Q36,79 35,79 L31,79 Q30,79 30,78 L30,28 Q30,27 31,27 Z" />
+    <!-- Right scroll roller -->
+    <path
+        android:fillColor="#2A2520"
+        android:pathData="M71,27 L75,27 Q76,27 76,28 L76,78 Q76,79 75,79 L71,79 Q70,79 70,78 L70,28 Q70,27 71,27 Z" />
+    <!-- Scroll center panel -->
+    <path
+        android:fillColor="#2A2520"
+        android:pathData="M38,30 L68,30 L68,76 L38,76 Z" />
+    <!-- 3 thin decreasing horizontal lines suggesting text -->
+    <path
+        android:fillColor="#F6F2EA"
+        android:pathData="M43,40 L63,40 L63,42.5 L43,42.5 Z" />
+    <path
+        android:fillColor="#F6F2EA"
+        android:pathData="M43,48 L59,48 L59,50.5 L43,50.5 Z" />
+    <path
+        android:fillColor="#F6F2EA"
+        android:pathData="M43,56 L54,56 L54,58.5 L43,58.5 Z" />
+    <!-- Vermilion seal overlapping lower-right edge -->
+    <path
+        android:fillColor="#C2502F"
+        android:pathData="M62,64 L74,64 Q76,64 76,66 L76,78 Q76,80 74,80 L62,80 Q60,80 60,78 L60,66 Q60,64 62,64 Z" />
+</vector>
